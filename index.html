@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desafío 1 - Calculando el Total</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <!-- Contenedor principal que agrupa la tarjeta y el total -->
+  <div class="wrapper">
+
+    <!-- Tarjeta de Producto (Req 1, 4) -->
+    <section class="card">
+      <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?q=80&w=400&auto=format&fit=crop" alt="Laptop Gamer" class="card-img">
+      
+      <h2 class="product-title">Laptop Gamer AMD</h2>
+      
+      <p class="price-text">Precio base: $<span id="precio-base">400000</span></p>
+      
+      <!-- Controles de cantidad -->
+      <div class="controls">
+        <span class="quantity-label">Cantidad: <span id="cantidad-valor">0</span></span>
+        <!-- Vinculación de funciones JS mediante el evento onclick -->
+        <button class="btn btn-add" onclick="incrementar()">+</button>
+        <button class="btn btn-subtract" onclick="decrementar()">-</button>
+      </div>
+    </section>
+
+    <!-- Sección de visualización de cobro (Req 3) -->
+    <div class="total-section">
+      <h3>Total a pagar:</h3>
+      <p class="total-value">$<span id="total-pagar">0</span></p>
+    </div>
+
+  </div>
+
+  <!-- Vinculación del script lógico -->
+  <script src="assets/script.js"></script>
+</body>
+</html>

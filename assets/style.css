@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f4f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Contenedor flexible para alinear la tarjeta y el total a pagar */
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Tarjeta de producto basada fielmente en las capturas */
+.card {
+  background-color: #729f3f; /* Verde oliva de la captura */
+  width: 320px;
+  padding: 25px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  color: #ffffff;
+}
+
+.card-img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  margin-bottom: 25px;
+}
+
+.product-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.price-text {
+  font-size: 1.5rem;
+  margin-bottom: 35px;
+}
+
+/* Fila de controles */
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.4rem;
+}
+
+.quantity-label {
+  margin-right: auto;
+}
+
+/* Botones naranjos interactivos */
+.btn {
+  background-color: #e69110; /* Naranjo de la captura */
+  color: #ffffff;
+  border: 1px solid #1a1a1a;
+  border-radius: 6px;
+  width: 38px;
+  height: 38px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 2px 2px 0px #1a1a1a;
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.btn:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px #1a1a1a;
+}
+
+/* Sección derecha para mostrar la sumatoria */
+.total-section {
+  font-size: 1.8rem;
+  color: #1a1a1a;
+  line-height: 1.2;
+}
+
+.total-value {
+  font-weight: bold;
+  margin-top: 5px;
+}
